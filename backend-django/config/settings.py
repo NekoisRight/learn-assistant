@@ -40,6 +40,11 @@ INSTALLED_APPS = [
     "apps.pages",
     "apps.articles",
     "apps.scenes",
+    "apps.accounts",
+    "apps.sessions",
+    "apps.mistakes",
+    "apps.reports",
+    "apps.vocabs",
 ]
 
 MIDDLEWARE = [
