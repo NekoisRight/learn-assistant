@@ -20,3 +20,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+#TODO 已完成生成和迁移操作
+#[x] uv run python manage.py makemigrations
+#[x] uv run python manage.py migrate

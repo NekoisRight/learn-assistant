@@ -2,7 +2,7 @@ from django.db import models
 
 class Session(models.Model):
     student = models.ForeignKey(
-        "account.Student",
+        "accounts.Student",
         on_delete=models.CASCADE,
         related_name="sessions"
     )

@@ -2,12 +2,12 @@ from django.db import models
 
 class Vocab(models.Model):
     student = models.ForeignKey(
-        "accounts.etudent",
+        "accounts.Student",
         on_delete=models.CASCADE,
         related_name="vocabs"
     )
     session = models.ForeignKey(
-        "Learning_sessions.Session",
+        "learning_sessions.Session",
         on_delete=models.CASCADE,
         related_name="vocabs"
     )

@@ -9,3 +9,7 @@ dependencies = [
 [[tool.uv.index]]
 url = "https://uv.agentsmirror.com/pypi/simple"
 default = true
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"

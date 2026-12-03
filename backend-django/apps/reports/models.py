@@ -2,7 +2,7 @@ from django.db import models
 
 class Report(models.Model):
     session = models.ForeignKey(
-        "learning_session.Session",
+        "learning_sessions.Session",
         on_delete=models.CASCADE,
         related_name="reports"
     )
@@ -12,7 +12,7 @@ class Report(models.Model):
         related_name="reports"
     )
 
-    grammer_issues = models.JSONField(default=list)
+    grammar_issues = models.JSONField(default=list)
     vocab_suggestions = models.JSONField(default=list)
     expression_upgrades = models.JSONField(default=list)
     task_completion = models.JSONField(default=dict)
